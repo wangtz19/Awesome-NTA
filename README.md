@@ -361,6 +361,7 @@ A curation of awesome papers, datasets and tools about network traffic analysis.
 | **dpkt** | Python library | Python | Pure-Python, zero-dependency pcap parser focused on L2–L4 plus common L7 protocols; often 10–50× faster than PyShark for ML feature extraction loops. | [link](https://github.com/kbandla/dpkt) |
 | **nFStream** | Python library | Python / C | High-throughput pcap-to-flow streaming with 80+ statistical features and optional nDPI application identification; modern alternative to CICFlowMeter for ML pipelines. | [link](https://github.com/nfstream/nfstream) |
 | **flowcontainer** | Python library | Python | Lightweight tshark wrapper that turns a pcap into per-flow records (5-tuple, packet sizes, inter-arrival times, payload bytes, TLS SNI, HTTP host, …) ready for ML feature engineering. | [link](https://github.com/jmhIcoding/flowcontainer) |
+| **PcapDecoder** | Browser (Web) | JavaScript | Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them; useful for quick network traffic review, protocol inspection, and incident investigation. | [link](https://pcapdecoder.com/online-pcap-analyzer/) |
 ### Packet Splitting / Editing
 | Tool | Type | Language | Description | Link |
 |---|---|---|---|---|
